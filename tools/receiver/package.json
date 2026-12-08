@@ -17,6 +17,6 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "standardwebhooks": "^1.1.1"
+    "standardwebhooks": "^1.4.2"
   }
 }
